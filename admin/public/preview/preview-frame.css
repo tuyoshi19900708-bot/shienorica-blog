@@ -1,0 +1,9 @@
+/* サイトプレビュー：iframe 内の「未公開プレビュー」表示（公開サイトの CSS には手を加えない） */
+.shn-preview-banner {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000;
+  padding: 8px 16px; text-align: center; font-size: 13px; font-weight: 700; letter-spacing: .04em;
+  font-family: "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", Meiryo, system-ui, sans-serif;
+  color: #fff; background: #a43d3d; box-shadow: 0 -2px 8px rgba(0, 0, 0, .2);
+}
+.shn-preview-banner.shn-preview-published { background: #2f6f4f; }
+body { padding-bottom: 40px; }

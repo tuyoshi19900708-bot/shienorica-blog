@@ -1,0 +1,10 @@
+{
+  "name": "shienorica-admin",
+  "private": true,
+  "type": "module",
+  "description": "SHIENORICA 管理画面（第1段階：ローカル検証専用）。依存パッケージなし。",
+  "scripts": {
+    "dev": "node dev/server.mjs",
+    "test": "node --test tests/api.test.mjs tests/editor-guard.test.mjs tests/preview.test.mjs tests/preview-frame.test.mjs"
+  }
+}

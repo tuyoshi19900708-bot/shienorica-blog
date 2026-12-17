@@ -1,0 +1,26 @@
+# 認証情報・環境変数（絶対にコミットしない）
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+*.pem
+*.key
+
+# ローカルDB・Wrangler の作業領域
+.wrangler/
+*.sqlite
+*.sqlite3
+*.db
+
+# Node.js / Python
+node_modules/
+__pycache__/
+
+# 管理画面の比較用書き出し・一時ファイル
+admin/.export/
+dist.__building__/
+
+# 公開用生成物・バックアップZIP
+dist/
+*.zip
+zip-backups/

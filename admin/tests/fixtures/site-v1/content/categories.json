@@ -1,0 +1,8 @@
+[
+  { "slug": "photo",   "name": "写真",       "description": "撮影の記録や機材、写真の楽しみ方について。" },
+  { "slug": "travel",  "name": "旅行",       "description": "旅先の風景や移動の記録について。" },
+  { "slug": "diy",     "name": "DIY",        "description": "ものづくりや暮らしの工夫について。" },
+  { "slug": "gadget",  "name": "ガジェット", "description": "道具やデバイスの使い方について。" },
+  { "slug": "appdev",  "name": "アプリ開発", "description": "ソフトウェア開発の記録について。" },
+  { "slug": "etsy",    "name": "Etsy",       "description": "Etsyでの出品・ショップ運営について。" }
+]

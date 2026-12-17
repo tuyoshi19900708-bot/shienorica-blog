@@ -1,0 +1,278 @@
+[
+  {
+    "slug": "shienorica-blog-start",
+    "title": "SHIENORICAブログを始めました",
+    "category": "photo",
+    "tags": [
+      "お知らせ"
+    ],
+    "excerpt": "はじめまして、SHIENORICAです。写真や旅行、DIY、ガジェット、アプリ開発など、日々の活動や興味のあることを紹介していきます。",
+    "cover": "assets/img/shienorica-blog-start.svg",
+    "date": "2026-11-21",
+    "updated": "2026-11-21",
+    "status": "published",
+    "isSample": false,
+    "body": "content/posts/shienorica-blog-start.md"
+  },
+  {
+    "slug": "sample-morning-light-photo",
+    "title": "【サンプル】朝の光で撮る、静かな街角スナップ",
+    "category": "photo",
+    "tags": [
+      "スナップ",
+      "朝",
+      "サンプル"
+    ],
+    "excerpt": "表示確認用の架空記事です。早朝のやわらかい光を使った街角スナップの楽しみ方を想定した内容です。",
+    "cover": "assets/img/sample-photo.svg",
+    "date": "2026-11-18",
+    "updated": "2026-11-18",
+    "status": "draft",
+    "isSample": true,
+    "body": "content/posts/sample-morning-light-photo.md"
+  },
+  {
+    "slug": "sample-coastal-train-trip",
+    "title": "【サンプル】海沿いのローカル線でのんびり日帰り旅",
+    "category": "travel",
+    "tags": [
+      "鉄道",
+      "日帰り",
+      "サンプル"
+    ],
+    "excerpt": "表示確認用の架空記事です。海沿いを走るローカル線で日帰り旅をする、という想定の旅行記です。",
+    "cover": "assets/img/sample-travel.svg",
+    "date": "2026-11-14",
+    "updated": "2026-11-14",
+    "status": "draft",
+    "isSample": true,
+    "body": "content/posts/sample-coastal-train-trip.md"
+  },
+  {
+    "slug": "sample-wooden-camera-shelf",
+    "title": "【サンプル】端材で作る、カメラ用の小さな飾り棚",
+    "category": "diy",
+    "tags": [
+      "木工",
+      "収納",
+      "サンプル"
+    ],
+    "excerpt": "表示確認用の架空記事です。端材を使って小さな棚を作る手順を想定したDIY記事です。",
+    "cover": "assets/img/sample-diy.svg",
+    "date": "2026-11-10",
+    "updated": "2026-11-10",
+    "status": "draft",
+    "isSample": true,
+    "body": "content/posts/sample-wooden-camera-shelf.md"
+  },
+  {
+    "slug": "sample-desk-gadget-setup",
+    "title": "【サンプル】作業机のガジェット配置を見直してみた",
+    "category": "gadget",
+    "tags": [
+      "デスク",
+      "整理",
+      "サンプル"
+    ],
+    "excerpt": "表示確認用の架空記事です。作業机まわりの道具の配置を見直す、という想定の記事です。",
+    "cover": "assets/img/sample-gadget.svg",
+    "date": "2026-11-06",
+    "updated": "2026-11-06",
+    "status": "draft",
+    "isSample": true,
+    "body": "content/posts/sample-desk-gadget-setup.md"
+  },
+  {
+    "slug": "sample-static-blog-build-notes",
+    "title": "【サンプル】静的サイトでブログを作るときのメモ",
+    "category": "appdev",
+    "tags": [
+      "Web",
+      "静的サイト",
+      "サンプル"
+    ],
+    "excerpt": "表示確認用の架空記事です。HTML・CSS・JavaScriptだけでブログを組み立てる際の考え方を想定したメモです。",
+    "cover": "assets/img/sample-appdev.svg",
+    "date": "2026-11-02",
+    "updated": "2026-11-02",
+    "status": "draft",
+    "isSample": true,
+    "body": "content/posts/sample-static-blog-build-notes.md"
+  },
+  {
+    "slug": "sample-etsy-listing-photos",
+    "title": "【サンプル】Etsyの商品写真を自然光で撮るコツ（想定）",
+    "category": "etsy",
+    "tags": [
+      "商品撮影",
+      "ショップ",
+      "サンプル"
+    ],
+    "excerpt": "表示確認用の架空記事です。Etsy出品用の商品写真を撮るときの一般的な工夫を想定した記事です。",
+    "cover": "assets/img/sample-etsy.svg",
+    "date": "2026-10-29",
+    "updated": "2026-10-29",
+    "status": "draft",
+    "isSample": true,
+    "body": "content/posts/sample-etsy-listing-photos.md"
+  },
+  {
+    "slug": "why-i-started-shienorica-blog",
+    "title": "SHIENORICAブログを作り始めた理由と、これからの目標",
+    "category": "appdev",
+    "tags": [
+      "SHIENORICA",
+      "ブログ運営"
+    ],
+    "excerpt": "写真・作品・アプリ開発の活動をひとつにまとめたSHIENORICAブログ。作り始めた理由と、これまでに作った仕組み、これからの目標を紹介します。",
+    "cover": "assets/img/why-i-started-shienorica-blog.svg",
+    "date": "2026-11-23",
+    "updated": "2026-11-23",
+    "status": "published",
+    "isSample": false,
+    "body": "content/posts/why-i-started-shienorica-blog.md"
+  },
+  {
+    "slug": "ai-website-for-programming-beginners",
+    "title": "プログラミング初心者がAIを使ってWebサイトを作るまで【SHIENORICAブログ制作記】",
+    "category": "appdev",
+    "tags": [
+      "AI",
+      "Webサイト制作",
+      "Cloudflare Pages",
+      "初心者"
+    ],
+    "excerpt": "プログラミング初心者がAIの助けを借りて、追加費用なしでブログを公開するまでの流れを紹介。構成の決め方、公開ミスを防ぐ仕組み、テストの考え方をまとめました。",
+    "cover": "assets/img/ai-website-for-programming-beginners.svg",
+    "date": "2026-12-18",
+    "updated": "2026-12-18",
+    "status": "published",
+    "isSample": false,
+    "body": "content/posts/ai-website-for-programming-beginners.md"
+  },
+  {
+    "slug": "synology-nas-personal-apps",
+    "title": "Synology NAS（DS923+）でのアプリ開発・検証環境づくり",
+    "category": "gadget",
+    "tags": [
+      "Synology",
+      "NAS",
+      "Container Manager",
+      "Docker"
+    ],
+    "excerpt": "Synology DS923+とContainer Managerを使って、個人用アプリの開発・検証環境を作っています。Docker・Cloudflare・HTTPSの設定で意識している安全面のポイントも紹介します。",
+    "cover": "assets/img/synology-nas-personal-apps.svg",
+    "date": "2026-11-22",
+    "updated": "2026-11-22",
+    "status": "draft",
+    "isSample": false,
+    "body": "content/posts/synology-nas-personal-apps.md"
+  },
+  {
+    "slug": "camera-profit-search-dev-log-1",
+    "title": "Camera Profit Search開発記録①：カメラ・レンズせどりの利益計算を自動化したい",
+    "category": "appdev",
+    "tags": [
+      "Camera Profit Search",
+      "開発記録",
+      "せどり",
+      "カメラ"
+    ],
+    "excerpt": "カメラ・レンズの仕入れ利益検索アプリ「Camera Profit Search」の開発記録①。eBay・Amazon販売を想定した利益計算の自動化など、開発中の機能と構想を紹介します。",
+    "cover": "assets/img/camera-profit-search-dev-log-1.svg",
+    "date": "2026-11-22",
+    "updated": "2026-11-22",
+    "status": "draft",
+    "isSample": false,
+    "body": "content/posts/camera-profit-search-dev-log-1.md"
+  },
+  {
+    "slug": "camera-profit-search-dev-log-2",
+    "title": "Camera Profit Search開発記録②：4つの課題と改善の進め方",
+    "category": "appdev",
+    "tags": [
+      "Camera Profit Search",
+      "開発記録",
+      "セキュリティ",
+      "NAS"
+    ],
+    "excerpt": "開発中のアプリ「Camera Profit Search」の開発記録②。NASの外部接続、eBay・AmazonのAPI連携と認証、セキュリティ検証、隔離環境でのテストという4つのテーマと、改善の進め方をまとめます。",
+    "cover": "assets/img/camera-profit-search-dev-log-2.svg",
+    "date": "2026-11-22",
+    "updated": "2026-11-22",
+    "status": "draft",
+    "isSample": false,
+    "body": "content/posts/camera-profit-search-dev-log-2.md"
+  },
+  {
+    "slug": "my-size-navi-dev-log-1",
+    "title": "My Size Navi開発記録①：自分に合うサイズを探す総合アプリの構想",
+    "category": "appdev",
+    "tags": [
+      "My Size Navi",
+      "開発記録",
+      "アプリ構想"
+    ],
+    "excerpt": "服や靴だけでなく、家具・寝具・スポーツ用品まで。身体データを共通の基盤にして、身体に関わる商品との適合性を確認する総合アプリ「My Size Navi」の構想を紹介します。",
+    "cover": "assets/img/my-size-navi-dev-log-1.svg",
+    "date": "2026-11-22",
+    "updated": "2026-11-22",
+    "status": "draft",
+    "isSample": false,
+    "body": "content/posts/my-size-navi-dev-log-1.md"
+  },
+  {
+    "slug": "ai-claude-code-development-workflow",
+    "title": "AIとClaude Codeを使ったアプリ開発の進め方｜調査→設計→実装→テスト→確認",
+    "category": "appdev",
+    "tags": [
+      "AI",
+      "Claude Code",
+      "開発の進め方",
+      "Ollama"
+    ],
+    "excerpt": "Claude Codeを使ったアプリ開発で実践している「調査→設計→実装→テスト→確認」の進め方と、バックアップや承認などの安全ルール、ローカルAIや記事作成自動化の構想を紹介します。",
+    "cover": "assets/img/ai-claude-code-development-workflow.svg",
+    "date": "2026-11-22",
+    "updated": "2026-11-22",
+    "status": "draft",
+    "isSample": false,
+    "body": "content/posts/ai-claude-code-development-workflow.md"
+  },
+  {
+    "slug": "photo-workflow-challenges",
+    "title": "写真の仕事で感じるRAW現像・写真管理の課題",
+    "category": "photo",
+    "tags": [
+      "写真管理",
+      "RAW現像",
+      "Lightroom Classic",
+      "Photoshop"
+    ],
+    "excerpt": "ウェディング・スポーツ・学校行事・物件撮影などの写真の仕事を通して考えている、写真管理と編集の課題。RAWとJPEGの扱いや、Lightroom Classic・Photoshopでの効率化の検討をまとめます。",
+    "cover": "assets/img/photo-workflow-challenges.svg",
+    "date": "2026-11-22",
+    "updated": "2026-11-22",
+    "status": "draft",
+    "isSample": false,
+    "body": "content/posts/photo-workflow-challenges.md"
+  },
+  {
+    "slug": "shienorica-contact-form",
+    "title": "SHIENORICAブログのお問い合わせフォームを完成させるまで｜本番だけ送信できない問題の解決",
+    "category": "appdev",
+    "tags": [
+      "お問い合わせフォーム",
+      "Cloudflare",
+      "Turnstile",
+      "開発記録"
+    ],
+    "excerpt": "追加費用なし・迷惑送信対策つき・内容を保存しないお問い合わせフォームを作るまでの記録。プレビューでは成功したのに本番だけ送信できなかった問題を、どう調べて解決したかを紹介します。",
+    "cover": "assets/img/shienorica-contact-form.svg",
+    "date": "2026-11-22",
+    "updated": "2026-11-22",
+    "status": "draft",
+    "isSample": false,
+    "body": "content/posts/shienorica-contact-form.md"
+  }
+]

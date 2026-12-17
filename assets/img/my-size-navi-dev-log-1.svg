@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="SHIENORICA BLOG - MY SIZE NAVI 01">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b3155"/><stop offset="1" stop-color="#0d1a30"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.5">
+      <stop offset="0" stop-color="#b89b5e" stop-opacity="0.18"/><stop offset="1" stop-color="#b89b5e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#glow)"/>
+  <rect x="40" y="40" width="1120" height="720" fill="none" stroke="#ffffff" stroke-opacity="0.12" stroke-width="2"/>
+  <rect x="490" y="276" width="220" height="48" rx="6" fill="none" stroke="#b89b5e" stroke-width="7"/><line x1="512" y1="276" x2="512" y2="310" stroke="#ffffff" stroke-width="5"/><line x1="534" y1="276" x2="534" y2="300" stroke="#ffffff" stroke-width="5"/><line x1="556" y1="276" x2="556" y2="310" stroke="#ffffff" stroke-width="5"/><line x1="578" y1="276" x2="578" y2="300" stroke="#ffffff" stroke-width="5"/><line x1="600" y1="276" x2="600" y2="310" stroke="#ffffff" stroke-width="5"/><line x1="622" y1="276" x2="622" y2="300" stroke="#ffffff" stroke-width="5"/><line x1="644" y1="276" x2="644" y2="310" stroke="#ffffff" stroke-width="5"/><line x1="666" y1="276" x2="666" y2="300" stroke="#ffffff" stroke-width="5"/><line x1="688" y1="276" x2="688" y2="310" stroke="#ffffff" stroke-width="5"/>
+  <text x="600" y="470" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="78" letter-spacing="22" fill="#ffffff">SHIENORICA</text>
+  <line x1="540" y1="512" x2="660" y2="512" stroke="#b89b5e" stroke-width="3"/>
+  <text x="600" y="566" text-anchor="middle" font-family="sans-serif" font-size="26" letter-spacing="10" fill="#ffffff" fill-opacity="0.7">MY SIZE NAVI 01</text>
+</svg>

@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "shienorica-blog-start",
+    "title": "SHIENORICAブログを始めました",
+    "category": "photo",
+    "tags": ["お知らせ"],
+    "excerpt": "はじめまして、SHIENORICAです。写真や旅行、DIY、ガジェット、アプリ開発など、日々の活動や興味のあることを紹介していきます。",
+    "cover": "assets/img/shienorica-blog-start.svg",
+    "date": "2026-11-21",
+    "updated": "2026-11-21",
+    "status": "published",
+    "isSample": false,
+    "body": "content/posts/shienorica-blog-start.md"
+  },
+  {
+    "slug": "sample-morning-light-photo",
+    "title": "【サンプル】朝の光で撮る、静かな街角スナップ",
+    "category": "photo",
+    "tags": ["スナップ", "朝", "サンプル"],
+    "excerpt": "表示確認用の架空記事です。早朝のやわらかい光を使った街角スナップの楽しみ方を想定した内容です。",
+    "cover": "assets/img/sample-photo.svg",
+    "date": "2026-11-18",
+    "updated": "2026-11-18",
+    "status": "draft",
+    "isSample": true,
+    "body": "content/posts/sample-morning-light-photo.md"
+  },
+  {
+    "slug": "sample-coastal-train-trip",
+    "title": "【サンプル】海沿いのローカル線でのんびり日帰り旅",
+    "category": "travel",
+    "tags": ["鉄道", "日帰り", "サンプル"],
+    "excerpt": "表示確認用の架空記事です。海沿いを走るローカル線で日帰り旅をする、という想定の旅行記です。",
+    "cover": "assets/img/sample-travel.svg",
+    "date": "2026-11-14",
+    "updated": "2026-11-14",
+    "status": "draft",
+    "isSample": true,
+    "body": "content/posts/sample-coastal-train-trip.md"
+  },
+  {
+    "slug": "sample-wooden-camera-shelf",
+    "title": "【サンプル】端材で作る、カメラ用の小さな飾り棚",
+    "category": "diy",
+    "tags": ["木工", "収納", "サンプル"],
+    "excerpt": "表示確認用の架空記事です。端材を使って小さな棚を作る手順を想定したDIY記事です。",
+    "cover": "assets/img/sample-diy.svg",
+    "date": "2026-11-10",
+    "updated": "2026-11-10",
+    "status": "draft",
+    "isSample": true,
+    "body": "content/posts/sample-wooden-camera-shelf.md"
+  },
+  {
+    "slug": "sample-desk-gadget-setup",
+    "title": "【サンプル】作業机のガジェット配置を見直してみた",
+    "category": "gadget",
+    "tags": ["デスク", "整理", "サンプル"],
+    "excerpt": "表示確認用の架空記事です。作業机まわりの道具の配置を見直す、という想定の記事です。",
+    "cover": "assets/img/sample-gadget.svg",
+    "date": "2026-11-06",
+    "updated": "2026-11-06",
+    "status": "draft",
+    "isSample": true,
+    "body": "content/posts/sample-desk-gadget-setup.md"
+  },
+  {
+    "slug": "sample-static-blog-build-notes",
+    "title": "【サンプル】静的サイトでブログを作るときのメモ",
+    "category": "appdev",
+    "tags": ["Web", "静的サイト", "サンプル"],
+    "excerpt": "表示確認用の架空記事です。HTML・CSS・JavaScriptだけでブログを組み立てる際の考え方を想定したメモです。",
+    "cover": "assets/img/sample-appdev.svg",
+    "date": "2026-11-02",
+    "updated": "2026-11-02",
+    "status": "draft",
+    "isSample": true,
+    "body": "content/posts/sample-static-blog-build-notes.md"
+  },
+  {
+    "slug": "sample-etsy-listing-photos",
+    "title": "【サンプル】Etsyの商品写真を自然光で撮るコツ（想定）",
+    "category": "etsy",
+    "tags": ["商品撮影", "ショップ", "サンプル"],
+    "excerpt": "表示確認用の架空記事です。Etsy出品用の商品写真を撮るときの一般的な工夫を想定した記事です。",
+    "cover": "assets/img/sample-etsy.svg",
+    "date": "2026-10-29",
+    "updated": "2026-10-29",
+    "status": "draft",
+    "isSample": true,
+    "body": "content/posts/sample-etsy-listing-photos.md"
+  }
+]

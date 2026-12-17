@@ -1,0 +1,29 @@
+/* お問い合わせフォーム（contact.html のみで読み込む） */
+.contact-form { margin: 0 0 40px; padding: 24px; border: 1px solid var(--line); border-radius: var(--radius); background: #fff; }
+.form-field { margin-bottom: 18px; }
+.form-field label { display: block; font-weight: 600; font-size: .92rem; color: var(--navy-900); margin-bottom: 6px; }
+.form-field input[type="text"], .form-field input[type="email"], .form-field textarea {
+  width: 100%; font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px;
+  background: #fff; color: var(--ink);
+}
+.form-field textarea { resize: vertical; min-height: 180px; line-height: 1.7; }
+.form-field input:focus, .form-field textarea:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: var(--navy-500); }
+.form-field.has-error input, .form-field.has-error textarea { border-color: var(--danger); }
+.form-check { display: flex !important; gap: 10px; align-items: flex-start; font-weight: 400 !important; }
+.form-check input { width: 20px; height: 20px; margin-top: 3px; flex: 0 0 auto; }
+.required-mark { display: inline-block; margin-left: 6px; padding: 0 6px; border-radius: 4px; background: #fbf2f2; color: var(--danger); font-size: .72rem; font-weight: 700; vertical-align: middle; }
+.form-error { margin: 6px 0 0; font-size: .84rem; color: var(--danger); }
+.form-error:empty { display: none; }
+.form-hp { position: absolute !important; left: -10000px !important; width: 1px; height: 1px; overflow: hidden; }
+.form-turnstile { min-height: 65px; }
+.form-actions .btn { min-width: 160px; justify-content: center; }
+.form-actions .btn:disabled { opacity: .6; cursor: not-allowed; }
+.form-status { margin-top: 16px; }
+.form-status:empty { display: none; }
+.form-status .notice { margin: 0; }
+.notice-success { border-color: #2f6f4f; background: #eef7f1; }
+
+@media (max-width: 720px) {
+  .contact-form { padding: 18px 14px; }
+  .form-actions .btn { width: 100%; }
+}

@@ -1,0 +1,11 @@
+{
+  "programs": {
+    "amazon": {
+      "name": "Amazonアソシエイト",
+      "linkPatterns": [
+        "^https?://(www\\.)?amzn\\.(to|asia)/",
+        "^https?://(www\\.)?amazon\\.co\\.jp/.*[?&]tag="
+      ]
+    }
+  }
+}

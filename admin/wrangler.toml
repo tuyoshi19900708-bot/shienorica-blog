@@ -1,0 +1,17 @@
+# SHIENORICA 管理画面（公開ブログとは別の Cloudflare Pages プロジェクトとして設計）
+# 第1段階はローカル検証専用。本番の D1 はまだ作成していないため、database_id はダミーです。
+# 本番用の値や秘密情報をこのファイルに書かないでください（秘密情報は .dev.vars / Cloudflare の Secret へ）。
+
+name = "shienorica-admin"
+pages_build_output_dir = "./public"
+compatibility_date = "2025-09-01"
+
+# 秘密情報ではない設定値。管理画面の「公開サイトを別タブで開く」で使う（本番では公開サイトの URL に変更する）
+[vars]
+PUBLIC_SITE_URL = "http://localhost:8080/"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "shienorica-admin-local"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"

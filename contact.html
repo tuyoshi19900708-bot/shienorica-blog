@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>お問い合わせ | SHIENORICA</title>
+  <meta name="description" content="SHIENORICAへのお問い合わせについて">
+  <meta name="theme-color" content="#0d1a30">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/contact.css">
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main">本文へスキップ</a>
+  <header id="site-header" class="site-header"></header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="breadcrumb"><a href="index.html">ホーム</a> / お問い合わせ</p>
+        <h1>お問い合わせ</h1>
+        <p>お問い合わせ方法のご案内</p>
+      </div>
+    </section>
+
+    <div class="container narrow prose">
+      <h2>お問い合わせフォーム</h2>
+      <p>下記のフォームからお問い合わせいただけます。<span class="required-mark">必須</span>の項目をご入力ください。</p>
+
+      <div id="contact-form-unavailable" class="notice" hidden>
+        <p>現在、フォームからはお送りいただけません。お手数ですが、下記のメールアドレスまでお問い合わせください。</p>
+      </div>
+      <noscript><p class="notice">フォームを使うには JavaScript を有効にしてください。下記のメールアドレスからもお問い合わせいただけます。</p></noscript>
+
+      <form id="contact-form" class="contact-form" novalidate hidden>
+        <div class="form-field">
+          <label for="cf-name">お名前 <span class="required-mark">必須</span></label>
+          <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="100" required aria-describedby="cf-name-error">
+          <p class="form-error" id="cf-name-error"></p>
+        </div>
+        <div class="form-field">
+          <label for="cf-email">メールアドレス <span class="required-mark">必須</span></label>
+          <input id="cf-email" name="email" type="email" autocomplete="email" inputmode="email" maxlength="254" required aria-describedby="cf-email-error">
+          <p class="form-error" id="cf-email-error"></p>
+        </div>
+        <div class="form-field">
+          <label for="cf-subject">件名 <span class="required-mark">必須</span></label>
+          <input id="cf-subject" name="subject" type="text" maxlength="150" required aria-describedby="cf-subject-error">
+          <p class="form-error" id="cf-subject-error"></p>
+        </div>
+        <div class="form-field">
+          <label for="cf-message">お問い合わせ内容 <span class="required-mark">必須</span></label>
+          <textarea id="cf-message" name="message" rows="8" maxlength="5000" required aria-describedby="cf-message-error"></textarea>
+          <p class="form-error" id="cf-message-error"></p>
+        </div>
+        <div class="form-field form-hp" aria-hidden="true">
+          <label for="cf-website">ウェブサイト（入力しないでください）</label>
+          <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="form-field">
+          <label class="form-check">
+            <input id="cf-consent" name="consent" type="checkbox" required aria-describedby="cf-consent-error">
+            <span><a href="privacy.html" target="_blank" rel="noopener">プライバシーポリシー</a>に同意します <span class="required-mark">必須</span></span>
+          </label>
+          <p class="form-error" id="cf-consent-error"></p>
+        </div>
+        <div class="form-field">
+          <div id="cf-turnstile" class="form-turnstile"></div>
+          <p class="form-error" id="cf-token-error"></p>
+        </div>
+        <div class="form-actions">
+          <button id="cf-submit" class="btn" type="submit">送信する</button>
+        </div>
+        <div id="cf-status" class="form-status" role="status" aria-live="polite"></div>
+      </form>
+
+      <h2>メールでのお問い合わせ</h2>
+      <p>フォームをご利用になれない場合は、下記のメールアドレスまでお送りください。</p>
+
+      <div class="contact-box">
+        <p class="contact-label">お問い合わせ用メールアドレス</p>
+        <a class="contact-mail" href="mailto:shienorica.contact@gmail.com">shienorica.contact@gmail.com</a>
+        <p class="small muted">クリックすると、お使いのメールソフトが開きます。開かない場合は、アドレスをコピーしてご利用ください。</p>
+      </div>
+
+      <h2>お問い合わせ内容の例</h2>
+      <p>次のような内容について、お気軽にご連絡ください。</p>
+      <ul>
+        <li>写真撮影に関するご相談・お問い合わせ</li>
+        <li>作品（写真・制作物など）についてのお問い合わせ</li>
+        <li>アプリ開発に関するご相談・お問い合わせ</li>
+        <li>ブログ記事の内容に関するご質問・ご感想</li>
+        <li>その他、SHIENORICAへのご連絡</li>
+      </ul>
+
+      <h2>メール送信時のお願い</h2>
+      <p>スムーズにご案内できるよう、メールには次の内容をご記載ください。</p>
+      <ul>
+        <li>お名前（ニックネーム・会社名でも可）</li>
+        <li>お問い合わせの種類（例：写真撮影、作品、アプリ開発 など）</li>
+        <li>お問い合わせの内容</li>
+      </ul>
+
+      <h2>お問い合わせの前に</h2>
+      <ul>
+        <li>内容によっては、返信までお時間をいただく場合や、返信できない場合があります。</li>
+        <li>営業・勧誘を目的としたご連絡にはお応えできない場合があります。</li>
+        <li>いただいた個人情報の取り扱いについては、<a href="privacy.html">プライバシーポリシー</a>をご確認ください。</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="assets/js/markdown.js"></script>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/site.js"></script>
+  <script src="assets/js/pages.js"></script>
+  <script src="assets/js/contact.js"></script>
+</body>
+</html>
